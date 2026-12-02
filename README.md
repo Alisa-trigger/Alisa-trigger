@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/fetch.svg?v=6" alt="fastfetch-style card: Alisa, Frontend Engineer + UI/UX Designer, with skill bars" width="100%"/>
+  <img src="./assets/fetch.svg?v=7" alt="fastfetch-style card: Alisa, Frontend Engineer + UI/UX Designer, with skill bars" width="100%"/>
 </p>
 
 <p align="center">
