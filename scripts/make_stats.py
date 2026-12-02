@@ -94,7 +94,13 @@ def activity_card(u, count=31):
 if __name__ == '__main__':
     out = sys.argv[1]
     os.makedirs(out, exist_ok=True)
-    user = fetch()
+    try:
+        user = fetch()
+    except BaseException as e:
+        detail = e.read().decode() if hasattr(e, 'read') else ''
+        message = ' '.join(f'{e!r} {detail}'.split())
+        print('::error::' + message.replace('%', '%25'))
+        raise
     for name, card in (('stats.svg', stats_card), ('activity.svg', activity_card)):
         with open(os.path.join(out, name), 'w', encoding='utf-8') as f:
             f.write(card(user))
