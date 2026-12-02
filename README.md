@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/fetch.svg?v=4" alt="fastfetch-style card: Alisa, Frontend Engineer + UI/UX Designer, with skill bars" width="100%"/>
+  <img src="./assets/fetch.svg?v=5" alt="fastfetch-style card: Alisa, Frontend Engineer + UI/UX Designer, with skill bars" width="100%"/>
 </p>
 
 <p align="center">
@@ -94,6 +94,10 @@ I co-founded **Coldbeak**, an AI cold email startup, and owned its frontend, UI/
 <br/>
 <p align="center">
   <img src="./assets/now-playing.svg" alt="now playing: can't sleep" width="600"/>
+</p>
+
+<p align="center">
+  <img src="./assets/neko-butterfly.svg" alt="neko butterfly" width="100%"/>
 </p>
 
 <img src="./assets/h-ping.svg" alt="> ping alisa" height="44"/>
