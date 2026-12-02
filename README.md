@@ -81,11 +81,11 @@ I co-founded **Coldbeak**, an AI cold email startup, and owned its frontend, UI/
 <img src="./assets/h-stats.svg" alt="> git log --stats" height="44"/>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Alisa-trigger&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=ffb8d9&icon_color=ffb8d9&text_color=e8e8e8&rank_icon=github" alt="stats"/>
+  <img height="170" src="https://raw.githubusercontent.com/Alisa-trigger/Alisa-trigger/output/stats.svg" alt="stats"/>
   <img height="170" src="https://streak-stats.demolab.com?user=Alisa-trigger&hide_border=true&background=0a0a0a&ring=ffb8d9&fire=ffb8d9&currStreakLabel=ffb8d9&sideLabels=e8e8e8&currStreakNum=ffffff&sideNums=ffffff&dates=a6adc8&stroke=2e2e2e" alt="streak"/>
 </p>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Alisa-trigger&bg_color=0a0a0a&color=e8e8e8&line=ffb8d9&point=ffffff&area=true&area_color=ffb8d9&hide_border=true&custom_title=Activity" alt="activity graph" width="100%"/>
+  <img src="https://raw.githubusercontent.com/Alisa-trigger/Alisa-trigger/output/activity.svg" alt="activity graph" width="100%"/>
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/Alisa-trigger/Alisa-trigger/output/github-snake-dark.svg" alt="snake" width="100%"/>
