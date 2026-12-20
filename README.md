@@ -82,7 +82,7 @@ I co-founded **Coldbeak**, an AI cold email startup, and owned its frontend, UI/
 
 <p align="center">
   <img height="170" src="https://raw.githubusercontent.com/Alisa-trigger/Alisa-trigger/output/stats.svg" alt="stats"/>
-  <img height="170" src="https://streak-stats.demolab.com?user=Alisa-trigger&hide_border=true&background=0a0a0a&ring=ffb8d9&fire=ffb8d9&currStreakLabel=ffb8d9&sideLabels=e8e8e8&currStreakNum=ffffff&sideNums=ffffff&dates=a6adc8&stroke=2e2e2e" alt="streak"/>
+  <img height="170" src="https://raw.githubusercontent.com/Alisa-trigger/Alisa-trigger/output/streak.svg" alt="streak"/>
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/Alisa-trigger/Alisa-trigger/output/activity.svg" alt="activity graph" width="100%"/>
