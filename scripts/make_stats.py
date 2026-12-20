@@ -15,6 +15,7 @@ QUERY = '''query($login: String!) {
     }
     contributionsCollection {
       totalCommitContributions
+      restrictedContributionsCount
       contributionCalendar {
         totalContributions
         weeks { contributionDays { date contributionCount } }
@@ -50,9 +51,10 @@ def text(x, y, value, fill=TEXT, size=14, anchor='start', weight=400):
 
 def stats_card(u):
     c = u['contributionsCollection']
+    commits = c['totalCommitContributions'] + c['restrictedContributionsCount']
     rows = [
         ('Stars earned', sum(r['stargazerCount'] for r in u['repositories']['nodes'])),
-        ('Commits (last year)', c['totalCommitContributions']),
+        ('Commits (last year)', f'{commits:,}'),
         ('Pull requests', u['pullRequests']['totalCount']),
         ('Issues', u['issues']['totalCount']),
         ('Public repos', u['repositories']['totalCount']),
